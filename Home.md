@@ -1,0 +1,1 @@
+This is a collection of recommended coding practices I think are good ideas.
