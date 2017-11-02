@@ -1,7 +1,7 @@
 - ## Development
 
   - ### Workflow
-    - [[GitHub Flow]]]
+    - [[GitHub Flow]]
     - [[Github Templates]]
     - [[Creating a New Repository]]
     - [[Continuous Integration]]
@@ -36,7 +36,7 @@
 
     - #### Website Quality
       + [[Performance Optimisation]]
-        - [Image Optimisation & Compression]
+        - [[Image Optimisation & Compression]]
       + [[Accessibility]]
       + [[Markup Validation]]
       + [[SEO]]
